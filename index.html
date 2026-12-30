@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="University examination results, schedules, notifications and student enquiry portal.">
+  <title>University Examination Results Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">University Exam Portal</a>
+      <button class="menu-button"  aria-label="Open menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#notifications">Notifications</a></li>
+        <li><a href="#enquiry">Enquiry</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Examination Cell</p>
+          <h1>University Examination Results Portal</h1>
+          <p>Check results, examination schedules and important academic notifications in one place.</p>
+          <a class="button" href="#results">Check Results</a>
+        </div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJodxqKElwgSMhyPVLzZR6cOEPkW_YbgD1L7m4eD4Bdw&s=10" alt="Students studying on an Indian university campus">
+      </div>
+    </section>
+
+    <section id="results" class="section container">
+      <h2>Latest Examination Results</h2>
+      <div class="cards">
+        <article class="card"><h3>B.Sc. Computer Science</h3><p>Semester 4 results available</p><a href="#enquiry">View details</a></article>
+        <article class="card"><h3>B.Com. General</h3><p>Semester 2 results available</p><a href="#enquiry">View details</a></article>
+        <article class="card"><h3>B.A. English</h3><p>Semester 6 results available</p><a href="#enquiry">View details</a></article>
+      </div>
+    </section>
+
+    <section id="schedule" class="section section-light">
+      <div class="container">
+        <h2>Examination Schedule</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Upcoming semester examinations</caption>
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Subject</th>
+                <th>Time</th>
+                <th>Semester</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10 June</td>
+                <td>Mathematics</td>
+                <td>9:00 AM - 12:00 PM</td>
+                <td>II</td>
+              </tr>
+              <tr>
+                <td>12 June</td>
+                <td>Physics</td>
+                <td>9:00 AM - 12:00 PM</td>
+                <td>IV</td>
+              </tr>
+              <tr>
+                <td>14 June</td>
+                <td>Computer Science</td>
+                <td>9:00 AM - 12:00 PM</td>
+                <td>VI</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="notifications" class="section container">
+      <h2>Academic Notifications</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Recent examination notices</caption>
+          <thead>
+            <tr>
+              <th>Notice</th>
+              <th>Date</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Semester results will be published online</td>
+              <td>01 June</td>
+              <td>Important</td>
+            </tr>
+            <tr>
+              <td>Revaluation application deadline</td>
+              <td>18 June</td>
+              <td>Open</td>
+            </tr>
+            <tr>
+              <td>Hall ticket download</td>
+              <td>20 June</td>
+              <td>Upcoming</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="enquiry" class="section enquiry-section">
+      <div class="container">
+        <h2>Student Enquiry</h2>
+        <form class="enquiry-form" >
+          <label for="regNo">Registration Number</label>
+          <input id="regNo" name="regNo" type="text" placeholder="Example: 23CS101" required>
+          <label for="department">Department</label>
+          <select id="department" name="department" required>
+            <option value="">Select department</option>
+            <option>Computer Science</option>
+            <option>Commerce</option>
+            <option>English</option>
+            <option>Physics</option>
+          </select>
+          <label for="semester">Semester</label>
+          <select id="semester" name="semester" required>
+            <option value="">Select semester</option>
+            <option>Semester I</option>
+            <option>Semester II</option>
+            <option>Semester III</option>
+            <option>Semester IV</option>
+            <option>Semester V</option>
+            <option>Semester VI</option>
+          </select>
+          <label for="message">Your Question</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your question"></textarea>
+          <button class="button" type="submit">Submit Enquiry</button>
+          <p id="formMessage" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+<footer class="site-footer"><p>@ 2026 University Examination Cell. All rights reserved.</p></footer>
+</body>
+</html>

@@ -1,0 +1,414 @@
+
+:root {
+  --purple: #5b2a86;
+  --deep-purple: #3b185c;
+  --light-purple: #f2eafb;
+  --dark: #24152f;
+  --white: #fff;
+  --border: #d9cbe8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--dark);
+  line-height: 1.6;
+  background: #fff;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: auto;
+}
+
+/* Header animation */
+.site-header {
+  background: var(--purple);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  animation: slideDown 0.7s ease both;
+}
+
+.navbar {
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.logo:hover {
+  color: #eadbff;
+  transform: scale(1.05);
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background: #eadbff;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a:focus::after {
+  width: 100%;
+}
+
+.menu-button {
+  display: none;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 26px;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--deep-purple), #8b5bb5);
+  color: #fff;
+  padding: 75px 0;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: 1.1;
+  margin: 10px 0 18px;
+  animation: fadeUp 1s ease 0.2s both;
+}
+
+.hero p {
+  animation: fadeUp 1s ease 0.4s both;
+}
+
+.hero img {
+  width: 100%;
+  max-height: 330px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 5px solid #fff;
+  animation: zoomIn 1s ease 0.3s both;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.hero img:hover {
+  transform: scale(1.03) rotate(1deg);
+  box-shadow: 0 15px 35px #16052280;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 22px;
+  background: #fff;
+  color: var(--purple);
+  border: 2px solid #fff;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  animation: fadeUp 1s ease 0.6s both;
+}
+
+.button:hover,
+.button:focus {
+  background: #eadbff;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px #16052240;
+}
+
+.button:active {
+  transform: translateY(0) scale(0.97);
+}
+
+.section {
+  padding: 65px 0;
+}
+
+.section h2 {
+  color: var(--purple);
+  margin-bottom: 25px;
+  text-align: center;
+  animation: fadeUp 0.8s ease both;
+}
+
+.section-light,
+.enquiry-section {
+  background: var(--light-purple);
+}
+
+/* Cards: staggered entrance and hover animation */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 12px #32144a18;
+  animation: fadeUp 0.8s ease both;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 14px 28px #32144a30;
+  border-color: var(--purple);
+}
+
+.card::before {
+  content: '✓ ';
+  color: var(--purple);
+  font-weight: bold;
+}
+
+.card h3 {
+  display: inline;
+  color: var(--purple);
+}
+
+.card p {
+  margin: 12px 0;
+}
+
+.card a {
+  color: var(--purple);
+  font-weight: bold;
+  transition: color 0.25s ease;
+}
+
+.card a:hover {
+  color: var(--deep-purple);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  animation: fadeUp 0.9s ease both;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+  padding: 13px;
+  text-align: left;
+}
+
+th {
+  background: var(--purple);
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background: #faf7fd;
+}
+
+tr {
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+tr:hover {
+  background: #eadbff;
+}
+
+caption {
+  text-align: left;
+  padding: 8px 0;
+  font-weight: bold;
+}
+
+.enquiry-form {
+  max-width: 650px;
+  margin: auto;
+  background: #fff;
+  padding: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px #32144a18;
+  display: grid;
+  gap: 8px;
+  animation: zoomIn 0.8s ease both;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font: inherit;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #c9a9e8;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 5px #5b2a8620;
+  transform: translateY(-2px);
+}
+
+.enquiry-form .button {
+  background: var(--purple);
+  color: #fff;
+  width: max-content;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 25px;
+  background: var(--dark);
+  color: #fff;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .menu-button {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    right: 0;
+    background: var(--purple);
+    padding: 15px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hero-grid,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 45px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms;
+    animation-iteration-count: 1;
+    transition-duration: 0.01ms;
+    scroll-behavior: auto;
+  }
+}
